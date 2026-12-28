@@ -510,7 +510,8 @@ h2 {
   margin: 8px 0 12px;
 }
 
-.paper-actions a {
+.paper-actions a,
+.paper-actions .pending {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -529,6 +530,12 @@ h2 {
   border-color: var(--hairline-strong);
   background: #efeeed;
   color: var(--ink);
+}
+
+.paper-actions .pending {
+  color: var(--steel);
+  opacity: 0.65;
+  cursor: default;
 }
 
 .award {
@@ -708,7 +715,8 @@ span.paper-title:hover {
     width: 100%;
   }
 
-  .paper-actions a {
+  .paper-actions a,
+  .paper-actions .pending {
     min-height: 38px;
   }
 }
