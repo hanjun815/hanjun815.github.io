@@ -404,6 +404,27 @@ h2 {
   background: var(--canvas);
 }
 
+.timeline-card.has-logo {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+}
+
+.timeline-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timeline-logo img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 64px;
+}
+
 .timeline-title {
   margin: 0 0 6px;
   color: var(--ink);
@@ -687,6 +708,20 @@ span.paper-title:hover {
 }
 
 @media (max-width: 460px) {
+  .timeline-card.has-logo {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .timeline-logo {
+    justify-content: flex-start;
+  }
+
+  .timeline-logo img {
+    max-width: 104px;
+    max-height: 44px;
+  }
+
   .page-shell {
     width: calc(100% - 16px);
   }
