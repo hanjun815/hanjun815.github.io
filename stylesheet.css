@@ -23,6 +23,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
 body {
@@ -487,10 +488,6 @@ h2 {
   overflow-wrap: anywhere;
 }
 
-.timeline-institution:last-child {
-  margin-bottom: 0;
-}
-
 .timeline-description {
   margin: 0;
   color: var(--charcoal);
@@ -534,8 +531,24 @@ h2 {
   height: auto;
 }
 
+.concept-art {
+  position: relative;
+}
+
+.concept-art span {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(12, 26, 46, 0.82);
+  color: var(--on-dark);
+  font-size: 11px;
+}
+
 .paper-title {
   display: block;
+  margin: 0;
   color: var(--ink);
   font-size: 18px;
   font-weight: 700;
@@ -643,7 +656,8 @@ h2 {
   font-weight: 600;
 }
 
-span.paper-title:hover {
+span.paper-title:hover,
+h3.paper-title:hover {
   text-decoration: none;
 }
 
@@ -672,6 +686,10 @@ span.paper-title:hover {
 }
 
 @media (max-width: 900px) {
+  .site-nav a {
+    padding-inline: 7px;
+  }
+
   .hero-band {
     grid-template-columns: minmax(0, 1fr) 210px;
     padding: 32px 28px;
