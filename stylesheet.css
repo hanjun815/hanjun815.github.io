@@ -487,6 +487,10 @@ h2 {
   overflow-wrap: anywhere;
 }
 
+.timeline-institution:last-child {
+  margin-bottom: 0;
+}
+
 .timeline-description {
   margin: 0;
   color: var(--charcoal);
