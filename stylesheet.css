@@ -537,11 +537,6 @@ h2 {
   background: #000;
 }
 
-#projects .paper-media .thermal-preview {
-  object-fit: cover;
-  object-position: center bottom;
-}
-
 .paper-title {
   display: block;
   margin: 0;
