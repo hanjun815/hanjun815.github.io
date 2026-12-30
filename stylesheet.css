@@ -531,6 +531,17 @@ h2 {
   height: auto;
 }
 
+#projects .paper-media img {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #000;
+}
+
+#projects .paper-media .thermal-preview {
+  object-fit: cover;
+  object-position: center bottom;
+}
+
 .paper-title {
   display: block;
   margin: 0;
