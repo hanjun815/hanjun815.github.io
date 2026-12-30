@@ -531,21 +531,6 @@ h2 {
   height: auto;
 }
 
-.concept-art {
-  position: relative;
-}
-
-.concept-art span {
-  position: absolute;
-  right: 6px;
-  bottom: 6px;
-  padding: 2px 6px;
-  border-radius: 4px;
-  background: rgba(12, 26, 46, 0.82);
-  color: var(--on-dark);
-  font-size: 11px;
-}
-
 .paper-title {
   display: block;
   margin: 0;
